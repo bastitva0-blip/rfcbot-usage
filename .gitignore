@@ -1,0 +1,4 @@
+data/comments/
+data/threads.json
+collect-log*.txt
+__pycache__/
